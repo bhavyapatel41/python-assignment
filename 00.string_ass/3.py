@@ -13,7 +13,7 @@ for i in s:
             break
 
 print(total)
-            
+
 #1
 s=input("Enter string : ")
 l=len(s)
@@ -26,7 +26,37 @@ for i in range(len(s)):
                 if s[i+3]=="h":
                     count+=1
 
-print(count)
+
+test=2
+while(test>0):
+    l=int(input("Enter length : "))
+    s=input("Enter string : ")
+    
+    countw=0
+    counti=0
+    counts=0
+    counth=0
+    
+    for i in range(len(s)):
+        #print(s[i])
+        if s[i]=="w":
+            countw+=1
+        if s[i]=="i":
+            counti+=1
+        if s[i]=="s":
+            counts+=1
+        if s[i]=="h":
+            counth+=1
+
+        r=min(counti,counth,counts,countw)
+    
+    
+    print(r)
+
+    test-=1
+   
+
+# print(count)
 
 #3
 
@@ -75,5 +105,4 @@ for i in range(l):
     a=input()
     if a=="India":
         print(i+1)
-
 
